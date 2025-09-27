@@ -18,12 +18,14 @@ def form():
 def generate():
     name = request.form.get("name")
     email = request.form.get("email")
+    phone = request.form.get("phone")
     education = request.form.get("education")
     skills = request.form.get("skills")
     experience = request.form.get("experience")
 
     rendered = render_template("resume_template.html",
                                name=name, email=email,
+                               phone=phone,
                                education=education,
                                skills=skills,
                                experience=experience)
